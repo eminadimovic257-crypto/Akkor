@@ -1,1 +1,1 @@
-# Akkor
+h mi az# Akkor
